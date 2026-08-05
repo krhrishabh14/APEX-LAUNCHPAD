@@ -1,0 +1,6 @@
+{
+  "name": "Apex Launchpad",
+  "description": "Tier 1 Career Acceleration Platform for Tier 2/3/4 students with AI Career Counsellor, Skill Gap Roadmaps, Mock Interviews & Daily Challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

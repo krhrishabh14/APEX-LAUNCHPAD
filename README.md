@@ -6,9 +6,19 @@
 
 An Android app that helps engineering students from tier 2, 3 and 4 colleges prepare for jobs at top companies.
 
-**[Website](https://apex-launchpad-alpha.vercel.app)** · [Features](#features) · [Build it](#build-it) · [Ask for early access](mailto:hrishabh@quadengineers.online)
+**[Website](https://apex-launchpad-alpha.vercel.app)** · [Download](#download-for-android) · [Features](#features) · [Build it](#build-it) · [Contact](mailto:hrishabh@quadengineers.online)
 
 </div>
+
+## Download for Android
+
+**[Download apex-launchpad.apk](https://github.com/krhrishabh14/APEX-LAUNCHPAD/releases/latest/download/apex-launchpad.apk)** (Android 7.0 or newer)
+
+1. Open the link on your phone and download the file.
+2. Tap the downloaded file. If Android asks, allow your browser to install apps.
+3. Tap **Install**, then open **Apex Launchpad**.
+
+This is a debug build for testing. It has no AI key inside, so the AI features show built-in sample guidance. For live AI answers, [build it](#build-it) with your own Gemini API key. Each build is signed with a new key, so to update you must uninstall the old app first, which also deletes the data saved in it.
 
 ## Features
 

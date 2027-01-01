@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Apex Launchpad mark, for dark backgrounds -->
+    <group
+        android:scaleX="0.39243"
+        android:scaleY="0.39243"
+        android:translateX="5.704"
+        android:translateY="2.136">
+        <path
+            android:fillColor="#FFFFFF"
+            android:fillType="evenOdd"
+            android:pathData="M99 24H127L181 154H151L113 62L75 154H45ZM27 178H199V202H27Z" />
+        <path
+            android:fillColor="#8C86FF"
+            android:fillType="evenOdd"
+            android:pathData="M113 82C123 98 134 126 138 166L113 150L88 166C92 126 103 98 113 82Z" />
+    </group>
+</vector>

@@ -1,43 +1,69 @@
-# APEX-LAUNCHPAD
+<div align="center">
 
-An Android application project (**EDUCATION ACCELERATOR**) built with **Kotlin** (100%) and initialized from the AI Studio Android repository template.
+<img src="web/icon.svg" width="96" alt="Apex Launchpad icon" />
 
-## Overview
+# Apex Launchpad
 
-- **Purpose:** Education accelerator app under the APEX ecosystem.
-- **Platform:** Android (Gradle / Kotlin DSL setup).
-- **Origin:** Initialized from `google-gemini/aistudio-repository-template`.
+An Android app that helps engineering students from tier 2, 3 and 4 colleges prepare for jobs at top companies.
 
-## Repository Structure
+**[Website](https://apex-launchpad-alpha.vercel.app)** · [Features](#features) · [Build it](#build-it) · [Ask for early access](mailto:hrishabh@quadengineers.online)
+
+</div>
+
+## Features
+
+- **Resume analyzer:** paste your project bullets to get a score and stronger rewrites
+- **Mock interviews:** pick a target role, write an answer, then compare it with feedback and a model answer
+- **Career counsellor:** ask about your resume, off-campus applications or system design
+- **Skill roadmaps:** follow a path for your role, with projects that prove your skills
+- **Outreach playbook:** templates for cold emails and referral requests, plus offer negotiation
+
+## Status
+
+In development, and not on Google Play yet. Feedback in the app is written by AI, so treat it as practice.
+
+## Tech stack
+
+- Kotlin with Jetpack Compose
+- Room for on-device storage
+- Gemini API for the AI features
+- Gradle with the Kotlin DSL
+- Android 7.0 (API 24) or newer
+
+## Build it
+
+You need a recent version of Android Studio with Android SDK 36.
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/krhrishabh14/APEX-LAUNCHPAD.git
+   cd APEX-LAUNCHPAD
+   ```
+
+2. Create the debug signing key. The build looks for it in the project root, and it is not stored in Git:
+
+   ```bash
+   keytool -genkeypair -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug"
+   ```
+
+3. Copy `.env.example` to `.env` and set `GEMINI_API_KEY` to your own [Gemini API key](https://aistudio.google.com/apikey). The AI features need it. The key is packed into the app you build, so don't share a build that contains a private key.
+4. Open the folder in Android Studio, let Gradle sync, then run the `app` configuration.
+
+The repository does not include the Gradle wrapper, so build from Android Studio or with your own Gradle install.
+
+## Project layout
 
 ```text
 APEX-LAUNCHPAD/
-├── app/                 # Android application source & resources
-├── assets/.aistudio/     # AI Studio project assets & metadata
-├── gradle/              # Gradle wrapper configuration
-├── .env.example         # Environment variable template
-├── .gitignore           # Git ignore rules
-├── build.gradle.kts     # Root Gradle build script
-├── gradle.properties    # Gradle properties
-├── metadata.json        # Project metadata
-└── settings.gradle.kts  # Module configuration
-
+├── app/          Android app
+├── web/          Landing page, deployed to Vercel
+├── gradle/       Dependency versions
+└── .env.example  Settings template
 ```
 
-## Getting Started
+## About
 
-1. Clone the repository:
-```bash
-git clone [https://github.com/krhrishabh14/APEX-LAUNCHPAD.git](https://github.com/krhrishabh14/APEX-LAUNCHPAD.git)
-cd APEX-LAUNCHPAD
+Made by [Hrishabh Kumar](https://github.com/krhrishabh14) as part of [Quad Engineers](https://quadengineers.online).
 
-```
-
-
-2. Copy `.env.example` to `.env` (if required by your build) and configure any needed keys.
-3. Open the project in **Android Studio** and sync Gradle, or build from the CLI using the Gradle wrapper.
-
-## Author
-
-* [Hrishabh Kumar](https://github.com/krhrishabh14) — [APEX-LAUNCHPAD](https://github.com/krhrishabh14/APEX-LAUNCHPAD)
-
+© 2026 Quad Engineers. All rights reserved.
